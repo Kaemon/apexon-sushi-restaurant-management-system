@@ -1,51 +1,60 @@
-# 🍣 ApexOn Sushi Management System (IOOP Project)
+# 🍣 ApexOn Sushi Management System
 
-This is a multi-user restaurant management system for "ApexOn Sushi," developed as the group coursework for the "Introduction to Object-Oriented Programming (IOOP)" module.
+A multi-user restaurant management system for **ApexOn Sushi**, developed as a group project for the **Introduction to Object-Oriented Programming (IOOP)** module. Built with C# .NET Windows Forms and Microsoft SQL Server.
 
-The system is built using **C#** with **.NET Windows Forms** (WinForms) for the frontend and connects to a **Microsoft SQL Server** database for the backend.
+## 👥 User Roles
 
-The application supports five distinct user roles, each with specific permissions to manage the restaurant's operations.
+### 👤 Administrator
+- Full CRUD for all user accounts (Manager, Chef, etc.)
+- View customer feedback
+- View sales reports (filter by month, category, chef)
+- Update own profile
 
-## 🔑 Key Features by Role
+### 👔 Manager
+- Full CRUD for menu items and categories (Sashimi, Nigiri, Sushi, etc.)
+- Full CRUD for restaurant halls (capacity, party types)
+- View reservation reports (filter by month and type)
+- Update own profile
 
-### 1. Administrator
-Responsible for system-wide user management and oversight.
-* **User Management**: Full CRUD (Add, Edit, Delete) for all user accounts (Manager, Chef, etc.).
-* **View Customer Feedback**: Reviews feedback submitted by customers.
-* **View Sales Report**: Accesses sales reports, with filters for month, category, and chef.
-* **Update Profile**: Manages their own administrator account credentials.
+### 👨‍🍳 Chef
+- View and update incoming order status (In Progress / Complete)
+- Full CRUD for ingredient inventory
+- Update own profile
 
-### 2. Manager 
-Responsible for managing the restaurant's menu, pricing, and reservation infrastructure.
-* **Menu Management**: Full CRUD (Add, Edit, Delete, Search) for all menu items and categories (e.g., Sashimi, Nigiri, Sushi).
-* **Hall Management**: Full CRUD (Add, Edit, Delete) for managing restaurant hall details, capacity, and party types.
-* **View Reservation Report**: Generates and views reservation reports, with filters by month and reservation type.
-* **Update Profile**: Manages their own manager account credentials.
+### 📋 Reservation Coordinator
+- Process new reservation requests
+- Manage and update existing reservations
+- View all pending and confirmed requests
+- Update own profile
 
-### 3. Chef 
-Responsible for kitchen operations, including order processing and inventory.
-* **Order Management**: Views incoming customer orders and updates their status (e.g., "Mark as in progress," "Mark as complete").
-* **Inventory Management**: Full CRUD (Add, Edit, Delete, Search) for managing ingredient inventory, quantities, and prices.
-* **Update Profile**: Manages their own administrator account credentials.
+### 🧑‍💼 Customer
+- Browse menu by category and place orders
+- Submit dining feedback
+- Make private dining room reservations
+- Check reservation status
+- Update own profile
 
-### 4. Reservation Coordinator
-Responsible for managing all customer reservation requests.
-* **Process Reservations**: Handles new reservation requests from customers.
-* **Manage Reservations**: Edits and updates the status of existing reservations.
-* **View Customer Requests**: Views all pending and confirmed reservation requests.
-* **Update Profile**: Manages their own coordinator account credentials.
+## 🛠️ Tech Stack
 
-### 5. Customer 
-The public-facing role for restaurant patrons.
-* **Browse & Order**: Browses the menu by category, selects items, and places an order.
-* **Submit Feedback**: Provides dining feedback after an order.
-* **Make Reservation**: Submits a request to reserve a private dining room.
-* **Check Status**: Checks the status of their pending or confirmed reservations.
-* **Update Profile**: Manages their own customer account credentials.
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
-## 💻 Tech Stack
+## 🚀 Getting Started
 
-* **Language**: C#
-* **Framework**: .NET Windows Forms
-* **Database**: Microsoft SQL Server
-* **IDE**: Visual Studio
+### Prerequisites
+- Visual Studio 2019+
+- .NET Framework
+- Microsoft SQL Server
+
+### Installation
+1. Clone the repository
+2. Open the `.sln` file in Visual Studio
+3. Set up the SQL Server database using the provided SQL scripts
+4. Update the connection string in the config file
+5. Build and run the project
+
+## 📚 About
+
+Built as a university group project to demonstrate Object-Oriented Programming concepts through a real-world restaurant management system with role-based access control.
